@@ -1,0 +1,29 @@
+[
+    {
+        "name": "abhay",
+        "age": 34,
+        "phone": 3274982374,
+        "email": "hakfaahfjds",
+        "pin": 1111,
+        "account no": "@789jK",
+        "balance": 0
+    },
+    {
+        "name": "mohan",
+        "age": 33,
+        "phone": 8888889789,
+        "email": "mohan@mohani.com",
+        "pin": 2222,
+        "account no": "#10H3H",
+        "balance": 0
+    },
+    {
+        "name": "om gupta",
+        "age": 19,
+        "phone": 8098234,
+        "email": "aksjd",
+        "pin": 1234,
+        "account no": "05dp2@",
+        "balance": 0
+    }
+]
