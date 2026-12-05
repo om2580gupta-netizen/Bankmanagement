@@ -1,29 +1,31 @@
 [
     {
-        "name": "abhay",
-        "age": 34,
-        "phone": 3274982374,
-        "email": "hakfaahfjds",
-        "pin": 1111,
-        "account no": "@789jK",
-        "balance": 0
-    },
-    {
-        "name": "mohan",
-        "age": 33,
-        "phone": 8888889789,
-        "email": "mohan@mohani.com",
-        "pin": 2222,
-        "account no": "#10H3H",
-        "balance": 0
-    },
-    {
         "name": "om gupta",
-        "age": 19,
-        "phone": 8098234,
-        "email": "aksjd",
-        "pin": 1234,
-        "account no": "05dp2@",
-        "balance": 0
+        "age": 18,
+        "phone": "9244341081",
+        "email": "om2580gupta@gmail.com",
+        "pin": "1234",
+        "account no": "5N02C#",
+        "balance": 2346091047,
+        "transactions": [
+            {
+                "time": "05 Dec 2026, 10:30 PM",
+                "type": "Withdrawal",
+                "amount": 832423,
+                "balance_after": 2346091047
+            },
+            {
+                "time": "05 Dec 2026, 10:30 PM",
+                "type": "Deposit",
+                "amount": 2346923470,
+                "balance_after": 2346923470
+            },
+            {
+                "time": "05 Dec 2026, 10:29 PM",
+                "type": "Account Opened",
+                "amount": 0,
+                "balance_after": 0
+            }
+        ]
     }
 ]
